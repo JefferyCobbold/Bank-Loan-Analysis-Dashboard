@@ -1,0 +1,5 @@
+,CV AUC,Test AUC
+Logistic regression,0.768,0.829
+Random forest,0.779,not tested
+Neural network,0.769,not tested
+Ensemble,0.774,0.842
