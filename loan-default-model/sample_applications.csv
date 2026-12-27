@@ -1,0 +1,5 @@
+applicant,stated_monthly_sales,recorded_monthly_sales,monthly_stock_cost,monthly_business_expenses,monthly_household_expenses,existing_repayments,months_in_business,requested_amount,requested_months,monthly_rate
+Sample trader A,12000,11500,7000,900,1500,0,48,5000,6,0.04
+Sample tailor B,6000,5800,2000,700,1600,300,30,6000,3,0.04
+Sample vendor C,9000,6000,4000,500,1200,0,24,4000,6,0.04
+Sample farmer D,5000,4800,2500,600,1500,400,8,3000,6,0.04
